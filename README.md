@@ -1,4 +1,7 @@
-# springboot-gradle-common-templete-BOM
+## Gradle 빌드 아키텍처 
+<img src="https://docs.gradle.org/current/userguide/img/gradle-basic-1.png"/>
+[출처] https://docs.gradle.org/current/userguide/gradle_basics.html
+
 
 ## English
 BOM simplifies dependency version management by centralizing it, ensuring consistent versions across projects and reducing conflicts.<br>
